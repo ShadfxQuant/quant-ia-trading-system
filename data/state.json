@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-28T16:00:10.224759+00:00",
+  "generated_at_utc": "2026-11-28T22:28:21.344990+00:00",
   "engine": {
     "pullback_base_pct": 0.3,
     "pullback_cap_pct": 1.0,
@@ -13308,29 +13308,33 @@
   "errors": {},
   "macro": {
     "verdict": "RISK_OFF",
-    "risk_off_score": 7,
-    "risk_on_score": 5,
+    "risk_off_score": 10,
+    "risk_on_score": 3,
     "theme_hits": {
-      "war": 5,
+      "war": 6,
       "banking": 0,
-      "recession": 0,
-      "rate_hike": 0,
+      "recession": 1,
+      "rate_hike": 1,
       "crash": 2,
       "rate_cut": 0,
-      "risk_on": 5
+      "risk_on": 3
     },
     "sample_headlines": {
       "war": [
+        "Dozens killed in Myanmar military strikes on wedding venue and school",
         "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-        "Eight killed in Peruvian military helicopter crash",
-        "Weary of war but with no sign of backing down, Kyiv faces another punishing winter"
+        "Eight killed in Peruvian military helicopter crash"
       ],
       "banking": [],
-      "recession": [],
-      "rate_hike": [],
+      "recession": [
+        "France Slips Into Recession as Exports Sag - WSJ"
+      ],
+      "rate_hike": [
+        "Trump demands GDP data probe as chances of rate hike rise: What to know - The Hill"
+      ],
       "crash": [
         "Eight killed in Peruvian military helicopter crash",
-        "Trump Says He Was \u2018A Little Concerned\u2019 By Stock Selloff, Insists Nvidia CEO Huang Poses No Security Risk - Forbes"
+        "I\u2019m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?"
       ],
       "rate_cut": [],
       "risk_on": [
@@ -13339,14 +13343,14 @@
         "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations"
       ]
     },
-    "n_headlines": 87,
+    "n_headlines": 88,
     "sources_used": [
       "bbc_world",
       "cnbc_top",
       "marketwatch",
       "newsapi"
     ],
-    "fetched_at": 1795881611.2768168,
+    "fetched_at": 1795904902.1025364,
     "risk_off_themes": [
       "banking",
       "crash",
