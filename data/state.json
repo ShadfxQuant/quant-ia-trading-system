@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-28T22:28:21.344990+00:00",
+  "generated_at_utc": "2026-11-29T16:03:28.645983+00:00",
   "engine": {
     "pullback_base_pct": 0.3,
     "pullback_cap_pct": 1.0,
@@ -8893,13 +8893,13 @@
         "adx": 30.27,
         "ema_slope_4bar": -0.4581,
         "regime_pct_24h": 100.0,
-        "macro_tilt": "conflicts",
+        "macro_tilt": "neutral",
         "flip": [
           "Close > EMA50 (334.12)",
           "ADX falls below 20 (now 30.3)",
           "EMA50 crosses back above SMA130"
         ],
-        "narrative": "GLD leans short (ADX 30.3, close 333.49 vs EMA50 334.12) and the trend is strong. The regime filter is mostly green. Macro backdrop conflicts with this read \u2014 size cautiously."
+        "narrative": "GLD leans short (ADX 30.3, close 333.49 vs EMA50 334.12) and the trend is strong. The regime filter is mostly green."
       },
       "bars": [
         {
@@ -13307,38 +13307,30 @@
   },
   "errors": {},
   "macro": {
-    "verdict": "RISK_OFF",
-    "risk_off_score": 10,
-    "risk_on_score": 3,
+    "verdict": "NEUTRAL",
+    "risk_off_score": 3,
+    "risk_on_score": 2,
     "theme_hits": {
-      "war": 6,
+      "war": 3,
       "banking": 0,
-      "recession": 1,
-      "rate_hike": 1,
-      "crash": 2,
+      "recession": 0,
+      "rate_hike": 0,
+      "crash": 0,
       "rate_cut": 0,
-      "risk_on": 3
+      "risk_on": 2
     },
     "sample_headlines": {
       "war": [
+        "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
         "Dozens killed in Myanmar military strikes on wedding venue and school",
-        "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-        "Eight killed in Peruvian military helicopter crash"
+        "Two staff killed in Israeli strike on Gaza medical clinic, MSF says"
       ],
       "banking": [],
-      "recession": [
-        "France Slips Into Recession as Exports Sag - WSJ"
-      ],
-      "rate_hike": [
-        "Trump demands GDP data probe as chances of rate hike rise: What to know - The Hill"
-      ],
-      "crash": [
-        "Eight killed in Peruvian military helicopter crash",
-        "I\u2019m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?"
-      ],
+      "recession": [],
+      "rate_hike": [],
+      "crash": [],
       "rate_cut": [],
       "risk_on": [
-        "Spanish PM and rivals rally supporters in final pitch for votes",
         "New car prices are at a record high. Here's where to look for deals",
         "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations"
       ]
@@ -13350,7 +13342,7 @@
       "marketwatch",
       "newsapi"
     ],
-    "fetched_at": 1795904902.1025364,
+    "fetched_at": 1795968209.2916043,
     "risk_off_themes": [
       "banking",
       "crash",
