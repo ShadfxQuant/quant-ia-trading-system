@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T06:57:37.478350+00:00",
+  "generated_at_utc": "2026-12-04T15:48:15.245855+00:00",
   "engine": {
     "pullback_base_pct": 0.3,
     "pullback_cap_pct": 1.0,
@@ -18,11 +18,11 @@
   "symbols": {
     "SPY": {
       "symbol": "SPY",
-      "bar_time_utc": "2026-12-03T20:30:00+00:00",
-      "close": 739.030029296875,
-      "ema": 732.4961178746121,
-      "sma": 735.1297987717849,
-      "vwap": 737.7072443787132,
+      "bar_time_utc": "2026-12-04T15:30:00+00:00",
+      "close": 729.989990234375,
+      "ema": 732.3064278118505,
+      "sma": 735.0369525615986,
+      "vwap": 731.3258004911695,
       "pullback_signal": 0,
       "trend_carry_signal": 0,
       "pullback_pyramid_ok": false,
@@ -31,40 +31,18 @@
       "trend_carry_pyramid_cap": 0,
       "read": {
         "bias": "neutral",
-        "strength": "chop",
-        "adx": 19.51,
-        "ema_slope_4bar": 1.0297,
+        "strength": "weak",
+        "adx": 20.62,
+        "ema_slope_4bar": 0.3301,
         "regime_pct_24h": 100.0,
         "macro_tilt": "neutral",
         "flip": [
           "Close + ADX both push above EMA50 with ADX \u2265 20",
           "Or close below EMA50 with ADX rising past 20"
         ],
-        "narrative": "SPY is neutral (ADX 19.5, close 739.03 vs EMA50 732.50) and the tape is choppy. The regime filter is mostly green."
+        "narrative": "SPY is neutral (ADX 20.6, close 729.99 vs EMA50 732.31) but the trend is only weak. The regime filter is mostly green."
       },
       "bars": [
-        {
-          "t": "2026-09-14T15:30:00+00:00",
-          "o": 759.5499877929688,
-          "h": 762.5999755859375,
-          "l": 759.4500122070312,
-          "c": 762.02001953125,
-          "v": 4618424.0,
-          "ema": 764.2559350392339,
-          "sma": 766.219414813702,
-          "vwap": 759.8421819246855
-        },
-        {
-          "t": "2026-09-14T16:30:00+00:00",
-          "o": 762.0,
-          "h": 763.52001953125,
-          "l": 761.8300170898438,
-          "c": 762.6799926757812,
-          "v": 2920439.0,
-          "ema": 764.1941333779221,
-          "sma": 766.1424917367789,
-          "vwap": 760.2486393842075
-        },
         {
           "t": "2026-09-14T17:30:00+00:00",
           "o": 762.7150268554688,
@@ -4442,16 +4420,38 @@
           "ema": 732.4961178746121,
           "sma": 735.1297987717849,
           "vwap": 737.7072443787132
+        },
+        {
+          "t": "2026-12-04T14:30:00+00:00",
+          "o": 734.1099853515625,
+          "h": 736.2000122070312,
+          "l": 728.9199829101562,
+          "c": 730.0700073242188,
+          "v": 34572217.0,
+          "ema": 732.4009762844006,
+          "sma": 735.1062603290264,
+          "vwap": 731.7300008138021
+        },
+        {
+          "t": "2026-12-04T15:30:00+00:00",
+          "o": 730.0599975585938,
+          "h": 731.8499755859375,
+          "l": 729.4199829101562,
+          "c": 729.989990234375,
+          "v": 15427059.0,
+          "ema": 732.3064278118505,
+          "sma": 735.0369525615986,
+          "vwap": 731.3258004911695
         }
       ]
     },
     "^NDX": {
       "symbol": "^NDX",
-      "bar_time_utc": "2026-12-03T20:30:00+00:00",
-      "close": 27621.5,
-      "ema": 27102.08713647331,
-      "sma": 27142.832692307693,
-      "vwap": 27607.56870279911,
+      "bar_time_utc": "2026-12-04T15:30:00+00:00",
+      "close": 26901.99609375,
+      "ema": 27087.098597829172,
+      "sma": 27143.663777043268,
+      "vwap": 26998.699488315226,
       "pullback_signal": 0,
       "trend_carry_signal": 0,
       "pullback_pyramid_ok": false,
@@ -4460,40 +4460,18 @@
       "trend_carry_pyramid_cap": 0,
       "read": {
         "bias": "neutral",
-        "strength": "chop",
-        "adx": 19.18,
-        "ema_slope_4bar": 84.2318,
+        "strength": "weak",
+        "adx": 21.5,
+        "ema_slope_4bar": 27.2983,
         "regime_pct_24h": 100.0,
         "macro_tilt": "neutral",
         "flip": [
           "Close + ADX both push above EMA50 with ADX \u2265 20",
           "Or close below EMA50 with ADX rising past 20"
         ],
-        "narrative": "^NDX is neutral (ADX 19.2, close 27,621.50 vs EMA50 27,102.09) and the tape is choppy. The regime filter is mostly green."
+        "narrative": "^NDX is neutral (ADX 21.5, close 26,902.00 vs EMA50 27,087.10) but the trend is only weak. The regime filter is mostly green."
       },
       "bars": [
-        {
-          "t": "2026-09-14T15:30:00+00:00",
-          "o": 29067.609375,
-          "h": 29206.75390625,
-          "l": 29060.478515625,
-          "c": 29176.662109375,
-          "v": 113363048.0,
-          "ema": 29332.529098815863,
-          "sma": 29336.68114483173,
-          "vwap": 29081.741950097952
-        },
-        {
-          "t": "2026-09-14T16:30:00+00:00",
-          "o": 29174.435546875,
-          "h": 29256.93359375,
-          "l": 29167.7421875,
-          "c": 29256.91796875,
-          "v": 84888193.0,
-          "ema": 29329.56395646034,
-          "sma": 29330.94786658654,
-          "vwap": 29118.851597486464
-        },
         {
           "t": "2026-09-14T17:30:00+00:00",
           "o": 29257.626953125,
@@ -8871,16 +8849,38 @@
           "ema": 27102.08713647331,
           "sma": 27142.832692307693,
           "vwap": 27607.56870279911
+        },
+        {
+          "t": "2026-12-04T14:30:00+00:00",
+          "o": 27129.1875,
+          "h": 27267.09375,
+          "l": 26857.431640625,
+          "c": 26912.537109375,
+          "v": 350028685.0,
+          "ema": 27094.6538020773,
+          "sma": 27144.868704927885,
+          "vwap": 27012.35416666667
+        },
+        {
+          "t": "2026-12-04T15:30:00+00:00",
+          "o": 26905.876953125,
+          "h": 26996.345703125,
+          "l": 26879.076171875,
+          "c": 26901.99609375,
+          "v": 65568661.0,
+          "ema": 27087.098597829172,
+          "sma": 27143.663777043268,
+          "vwap": 26998.699488315226
         }
       ]
     },
     "GLD": {
       "symbol": "GLD",
-      "bar_time_utc": "2026-12-03T20:30:00+00:00",
-      "close": 342.70001220703125,
-      "ema": 335.87255372803344,
-      "sma": 346.067921095628,
-      "vwap": 343.9390245842025,
+      "bar_time_utc": "2026-12-04T15:30:00+00:00",
+      "close": 342.0899963378906,
+      "ema": 336.2899739346918,
+      "sma": 345.5750751201923,
+      "vwap": 340.96610162186806,
       "pullback_signal": 0,
       "trend_carry_signal": 0,
       "pullback_pyramid_ok": false,
@@ -8890,39 +8890,17 @@
       "read": {
         "bias": "neutral",
         "strength": "strong",
-        "adx": 36.83,
-        "ema_slope_4bar": 1.2897,
+        "adx": 35.88,
+        "ema_slope_4bar": 1.0139,
         "regime_pct_24h": 100.0,
         "macro_tilt": "neutral",
         "flip": [
           "Close + ADX both push above EMA50 with ADX \u2265 20",
           "Or close below EMA50 with ADX rising past 20"
         ],
-        "narrative": "GLD is neutral (ADX 36.8, close 342.70 vs EMA50 335.87) and the trend is strong. The regime filter is mostly green."
+        "narrative": "GLD is neutral (ADX 35.9, close 342.09 vs EMA50 336.29) and the trend is strong. The regime filter is mostly green."
       },
       "bars": [
-        {
-          "t": "2026-09-14T15:30:00+00:00",
-          "o": 392.7850036621094,
-          "h": 394.7200012207031,
-          "l": 392.69000244140625,
-          "c": 394.29400634765625,
-          "v": 702439.0,
-          "ema": 402.03867163386803,
-          "sma": 409.9733529897837,
-          "vwap": 392.2737702267429
-        },
-        {
-          "t": "2026-09-14T16:30:00+00:00",
-          "o": 394.26800537109375,
-          "h": 395.8999938964844,
-          "l": 394.2179870605469,
-          "c": 395.3699951171875,
-          "v": 723129.0,
-          "ema": 401.7771549077237,
-          "sma": 409.8956606351412,
-          "vwap": 392.7045116462132
-        },
         {
           "t": "2026-09-14T17:30:00+00:00",
           "o": 395.3999938964844,
@@ -13300,6 +13278,28 @@
           "ema": 335.87255372803344,
           "sma": 346.067921095628,
           "vwap": 343.9390245842025
+        },
+        {
+          "t": "2026-12-04T14:30:00+00:00",
+          "o": 340.8299865722656,
+          "h": 342.239990234375,
+          "l": 340.010009765625,
+          "c": 340.4800109863281,
+          "v": 2775249.0,
+          "ema": 336.05323832639795,
+          "sma": 345.7979212834285,
+          "vwap": 340.9100036621094
+        },
+        {
+          "t": "2026-12-04T15:30:00+00:00",
+          "o": 340.5299987792969,
+          "h": 342.0899963378906,
+          "l": 340.4599914550781,
+          "c": 342.0899963378906,
+          "v": 268165.0,
+          "ema": 336.2899739346918,
+          "sma": 345.5750751201923,
+          "vwap": 340.96610162186806
         }
       ]
     }
@@ -13307,45 +13307,42 @@
   "errors": {},
   "macro": {
     "verdict": "NEUTRAL",
-    "risk_off_score": 4,
-    "risk_on_score": 3,
+    "risk_off_score": 3,
+    "risk_on_score": 2,
     "theme_hits": {
-      "war": 2,
+      "war": 0,
       "banking": 0,
       "recession": 1,
-      "rate_hike": 1,
-      "crash": 0,
+      "rate_hike": 0,
+      "crash": 2,
       "rate_cut": 0,
-      "risk_on": 3
+      "risk_on": 2
     },
     "sample_headlines": {
-      "war": [
-        "Rubio warns Ukraine war risks spreading into other countries",
-        "Gas could surge an extra $0.75 per gallon in 5 states as Iran War tax breaks expire - New York Post"
-      ],
+      "war": [],
       "banking": [],
       "recession": [
-        "Flock announces layoffs, nearly 400 positions gone, citing \u2018most challenging year\u2019 it\u2019s had - WSB-TV"
+        "US Jobless Claims Drop to Lowest Since 1960s in Holiday Week - Bloomberg.com"
       ],
-      "rate_hike": [
-        "BTC news: Below $58,000 as 50-basis-point Fed rate hike talk returns - CoinDesk"
+      "rate_hike": [],
+      "crash": [
+        "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+        "Bond yields are flashing the warning that preceded the 2008 crash and Japan\u2019s real-estate bust, says Bank of America strategist"
       ],
-      "crash": [],
       "rate_cut": [],
       "risk_on": [
         "Number of billionaires hits record high, banking giant says",
-        "Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink - Yahoo Finance",
-        "Asian Stocks Set for Gains as Chip Rally Pauses: Markets Wrap - Bloomberg.com"
+        "There are now enough \u2018buy\u2019 signals to bet on a stock market rally \u2014 but there\u2019s one problem"
       ]
     },
-    "n_headlines": 89,
+    "n_headlines": 88,
     "sources_used": [
       "bbc_world",
       "cnbc_top",
       "marketwatch",
       "newsapi"
     ],
-    "fetched_at": 1796367458.3681712,
+    "fetched_at": 1796399295.8466158,
     "risk_off_themes": [
       "banking",
       "crash",
@@ -13366,17 +13363,6 @@
     "return_pct": -8.02,
     "open_count": 5,
     "closed_count": 35,
-    "actions": [
-      {
-        "event": "close",
-        "symbol": "GLD",
-        "strategy": "pullback",
-        "side": "SHORT",
-        "reason": "stop",
-        "exit_price": 342.71388626098627,
-        "pnl": -344.15,
-        "equity_after": 91978.78
-      }
-    ]
+    "actions": []
   }
 }
