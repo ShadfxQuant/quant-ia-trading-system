@@ -1,5 +1,5 @@
 {
-  "equity": 92322.9212275196,
+  "equity": 91978.77514938521,
   "initial_capital": 100000.0,
   "cash": 100093.92824218668,
   "open_positions": [
@@ -77,21 +77,6 @@
       "bar_time_at_entry": "2026-11-23T18:30:00+00:00",
       "tp1_hit": false,
       "remaining_size": 27531.686250751372
-    },
-    {
-      "symbol": "GLD",
-      "strategy": "pullback",
-      "side": -1,
-      "entry_time": "2026-11-23T19:01:57.678488+00:00",
-      "entry_price": 334.3550109863281,
-      "size": 27531.686250751372,
-      "stop_pct": 0.025,
-      "tp1_pct": 0.04,
-      "tp2_pct": 0.15,
-      "tp1_size_frac": 0.5,
-      "bar_time_at_entry": "2026-11-23T18:30:00+00:00",
-      "tp1_hit": true,
-      "remaining_size": 13765.843125375686
     }
   ],
   "closed_trades": [
@@ -502,8 +487,20 @@
       "size": 13765.843125375686,
       "pnl": 550.6337250150284,
       "reason": "tp1"
+    },
+    {
+      "symbol": "GLD",
+      "strategy": "pullback",
+      "side": -1,
+      "entry_time": "2026-11-23T19:01:57.678488+00:00",
+      "entry_price": 334.3550109863281,
+      "exit_time": "2026-12-04T06:57:46.636775+00:00",
+      "exit_price": 342.71388626098627,
+      "size": 13765.843125375686,
+      "pnl": -344.1460781343898,
+      "reason": "stop"
     }
   ],
-  "n_trades_total": 34,
-  "last_updated_utc": "2026-12-03T08:57:42.100648+00:00"
+  "n_trades_total": 35,
+  "last_updated_utc": "2026-12-04T06:57:46.636817+00:00"
 }
