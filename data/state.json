@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T16:12:23.375606+00:00",
+  "generated_at_utc": "2026-12-06T22:48:20.886700+00:00",
   "engine": {
     "pullback_base_pct": 0.3,
     "pullback_cap_pct": 1.0,
@@ -35,13 +35,13 @@
         "adx": 24.48,
         "ema_slope_4bar": -0.6173,
         "regime_pct_24h": 100.0,
-        "macro_tilt": "neutral",
+        "macro_tilt": "supports",
         "flip": [
           "Close > EMA50 (731.69)",
           "ADX falls below 20 (now 24.5)",
           "EMA50 crosses back above SMA130"
         ],
-        "narrative": "SPY leans short (ADX 24.5, close 728.16 vs EMA50 731.69) but the trend is only weak. The regime filter is mostly green."
+        "narrative": "SPY leans short (ADX 24.5, close 728.16 vs EMA50 731.69) but the trend is only weak. The regime filter is mostly green. Macro backdrop supports this read."
       },
       "bars": [
         {
@@ -4465,13 +4465,13 @@
         "adx": 26.06,
         "ema_slope_4bar": -26.3656,
         "regime_pct_24h": 100.0,
-        "macro_tilt": "neutral",
+        "macro_tilt": "supports",
         "flip": [
           "Close > EMA50 (27,063.94)",
           "ADX falls below 20 (now 26.1)",
           "EMA50 crosses back above SMA130"
         ],
-        "narrative": "^NDX leans short (ADX 26.1, close 26,895.92 vs EMA50 27,063.94) but the trend is only weak. The regime filter is mostly green."
+        "narrative": "^NDX leans short (ADX 26.1, close 26,895.92 vs EMA50 27,063.94) but the trend is only weak. The regime filter is mostly green. Macro backdrop supports this read."
       },
       "bars": [
         {
@@ -13308,17 +13308,17 @@
   },
   "errors": {},
   "macro": {
-    "verdict": "NEUTRAL",
-    "risk_off_score": 2,
-    "risk_on_score": 1,
+    "verdict": "RISK_OFF",
+    "risk_off_score": 5,
+    "risk_on_score": 0,
     "theme_hits": {
       "war": 2,
       "banking": 0,
       "recession": 0,
       "rate_hike": 0,
-      "crash": 0,
+      "crash": 3,
       "rate_cut": 0,
-      "risk_on": 1
+      "risk_on": 0
     },
     "sample_headlines": {
       "war": [
@@ -13328,20 +13328,22 @@
       "banking": [],
       "recession": [],
       "rate_hike": [],
-      "crash": [],
+      "crash": [
+        "Runner hurt in Colombia crash improving, say team",
+        "Vagueposting Is Fueling Encryption Panic - WIRED",
+        "Does the AI panic mean it\u2019s time to stash cash under the mattress? - Financial Times"
+      ],
       "rate_cut": [],
-      "risk_on": [
-        "U.S. dollar rally faces a major test as the Fed and a key inflation report loom"
-      ]
+      "risk_on": []
     },
-    "n_headlines": 88,
+    "n_headlines": 87,
     "sources_used": [
       "bbc_world",
       "cnbc_top",
       "marketwatch",
       "newsapi"
     ],
-    "fetched_at": 1796573543.8502493,
+    "fetched_at": 1796597301.7157497,
     "risk_off_themes": [
       "banking",
       "crash",
