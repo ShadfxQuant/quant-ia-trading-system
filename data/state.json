@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-05T22:42:17.032913+00:00",
+  "generated_at_utc": "2026-12-06T16:12:23.375606+00:00",
   "engine": {
     "pullback_base_pct": 0.3,
     "pullback_cap_pct": 1.0,
@@ -35,13 +35,13 @@
         "adx": 24.48,
         "ema_slope_4bar": -0.6173,
         "regime_pct_24h": 100.0,
-        "macro_tilt": "supports",
+        "macro_tilt": "neutral",
         "flip": [
           "Close > EMA50 (731.69)",
           "ADX falls below 20 (now 24.5)",
           "EMA50 crosses back above SMA130"
         ],
-        "narrative": "SPY leans short (ADX 24.5, close 728.16 vs EMA50 731.69) but the trend is only weak. The regime filter is mostly green. Macro backdrop supports this read."
+        "narrative": "SPY leans short (ADX 24.5, close 728.16 vs EMA50 731.69) but the trend is only weak. The regime filter is mostly green."
       },
       "bars": [
         {
@@ -4465,13 +4465,13 @@
         "adx": 26.06,
         "ema_slope_4bar": -26.3656,
         "regime_pct_24h": 100.0,
-        "macro_tilt": "supports",
+        "macro_tilt": "neutral",
         "flip": [
           "Close > EMA50 (27,063.94)",
           "ADX falls below 20 (now 26.1)",
           "EMA50 crosses back above SMA130"
         ],
-        "narrative": "^NDX leans short (ADX 26.1, close 26,895.92 vs EMA50 27,063.94) but the trend is only weak. The regime filter is mostly green. Macro backdrop supports this read."
+        "narrative": "^NDX leans short (ADX 26.1, close 26,895.92 vs EMA50 27,063.94) but the trend is only weak. The regime filter is mostly green."
       },
       "bars": [
         {
@@ -13308,40 +13308,40 @@
   },
   "errors": {},
   "macro": {
-    "verdict": "RISK_OFF",
-    "risk_off_score": 3,
-    "risk_on_score": 0,
+    "verdict": "NEUTRAL",
+    "risk_off_score": 2,
+    "risk_on_score": 1,
     "theme_hits": {
       "war": 2,
       "banking": 0,
       "recession": 0,
       "rate_hike": 0,
-      "crash": 1,
+      "crash": 0,
       "rate_cut": 0,
-      "risk_on": 0
+      "risk_on": 1
     },
     "sample_headlines": {
       "war": [
-        "US military executes Fort Hood attacker by firing squad",
-        "Nvidia \"core\" partner is part-owned by China, has links to its military - CBS News"
+        "Hamas military chief killed in overnight Gaza strike",
+        "US military executes Fort Hood attacker by firing squad"
       ],
       "banking": [],
       "recession": [],
       "rate_hike": [],
-      "crash": [
-        "Freedom Holding shares plunge as SEC charges company and CEO with fraud - Yahoo Finance"
-      ],
+      "crash": [],
       "rate_cut": [],
-      "risk_on": []
+      "risk_on": [
+        "U.S. dollar rally faces a major test as the Fed and a key inflation report loom"
+      ]
     },
-    "n_headlines": 86,
+    "n_headlines": 88,
     "sources_used": [
       "bbc_world",
       "cnbc_top",
       "marketwatch",
       "newsapi"
     ],
-    "fetched_at": 1796510538.3072617,
+    "fetched_at": 1796573543.8502493,
     "risk_off_themes": [
       "banking",
       "crash",
