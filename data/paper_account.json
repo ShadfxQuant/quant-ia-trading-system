@@ -1,5 +1,5 @@
 {
-  "equity": 91978.77514938521,
+  "equity": 92529.40887440024,
   "initial_capital": 100000.0,
   "cash": 100093.92824218668,
   "open_positions": [
@@ -60,8 +60,8 @@
       "tp2_pct": 0.15,
       "tp1_size_frac": 0.5,
       "bar_time_at_entry": "2026-11-23T18:30:00+00:00",
-      "tp1_hit": false,
-      "remaining_size": 27531.686250751372
+      "tp1_hit": true,
+      "remaining_size": 13765.843125375686
     },
     {
       "symbol": "SPY",
@@ -499,8 +499,20 @@
       "size": 13765.843125375686,
       "pnl": -344.1460781343898,
       "reason": "stop"
+    },
+    {
+      "symbol": "SPY",
+      "strategy": "pullback",
+      "side": -1,
+      "entry_time": "2026-11-23T19:01:57.678421+00:00",
+      "entry_price": 722.510009765625,
+      "exit_time": "2026-12-16T02:50:54.937068+00:00",
+      "exit_price": 693.609609375,
+      "size": 13765.843125375686,
+      "pnl": 550.6337250150276,
+      "reason": "tp1"
     }
   ],
-  "n_trades_total": 35,
-  "last_updated_utc": "2026-12-15T03:18:29.034734+00:00"
+  "n_trades_total": 36,
+  "last_updated_utc": "2026-12-16T02:50:54.937123+00:00"
 }
