@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T18:57:21.420153+00:00",
+  "generated_at_utc": "2026-12-17T22:42:57.368332+00:00",
   "engine": {
     "pullback_base_pct": 0.3,
     "pullback_cap_pct": 1.0,
@@ -18,11 +18,11 @@
   "symbols": {
     "SPY": {
       "symbol": "SPY",
-      "bar_time_utc": "2026-12-17T18:30:00+00:00",
-      "close": 717.1500244140625,
-      "ema": 707.2271724027005,
-      "sma": 717.6723689152644,
-      "vwap": 714.3083986956632,
+      "bar_time_utc": "2026-12-17T20:30:00+00:00",
+      "close": 719.0900268554688,
+      "ema": 708.0866383786823,
+      "sma": 717.6653301532452,
+      "vwap": 715.1537419677475,
       "pullback_signal": 0,
       "trend_carry_signal": 0,
       "pullback_pyramid_ok": false,
@@ -32,39 +32,17 @@
       "read": {
         "bias": "neutral",
         "strength": "strong",
-        "adx": 37.71,
-        "ema_slope_4bar": 1.5613,
+        "adx": 38.82,
+        "ema_slope_4bar": 1.7072,
         "regime_pct_24h": 100.0,
         "macro_tilt": "neutral",
         "flip": [
           "Close + ADX both push above EMA50 with ADX \u2265 20",
           "Or close below EMA50 with ADX rising past 20"
         ],
-        "narrative": "SPY is neutral (ADX 37.7, close 717.15 vs EMA50 707.23) and the trend is strong. The regime filter is mostly green."
+        "narrative": "SPY is neutral (ADX 38.8, close 719.09 vs EMA50 708.09) and the trend is strong. The regime filter is mostly green."
       },
       "bars": [
-        {
-          "t": "2026-09-28T13:30:00+00:00",
-          "o": 768.3499755859375,
-          "h": 768.6099853515625,
-          "l": 766.969970703125,
-          "c": 767.4500122070312,
-          "v": 7062049.0,
-          "ema": 767.5726924883846,
-          "sma": 765.2086153470553,
-          "vwap": 767.6766560872396
-        },
-        {
-          "t": "2026-09-28T14:30:00+00:00",
-          "o": 767.4401245117188,
-          "h": 767.4600219726562,
-          "l": 763.7150268554688,
-          "c": 765.0700073242188,
-          "v": 6168215.0,
-          "ema": 767.4745479721428,
-          "sma": 765.1991539588341,
-          "vwap": 766.6222352874046
-        },
         {
           "t": "2026-09-28T15:30:00+00:00",
           "o": 765.0900268554688,
@@ -4436,22 +4414,44 @@
           "t": "2026-12-17T18:30:00+00:00",
           "o": 717.6799926757812,
           "h": 717.8499755859375,
-          "l": 716.5250244140625,
-          "c": 717.1500244140625,
-          "v": 1919193.0,
-          "ema": 707.2271724027005,
-          "sma": 717.6723689152644,
-          "vwap": 714.3083986956632
+          "l": 716.0399780273438,
+          "c": 716.22998046875,
+          "v": 134099493.0,
+          "ema": 707.1910922479823,
+          "sma": 717.6652916541466,
+          "vwap": 715.0282960650734
+        },
+        {
+          "t": "2026-12-17T19:30:00+00:00",
+          "o": 716.2150268554688,
+          "h": 718.5900268554688,
+          "l": 715.760009765625,
+          "c": 718.5750122070312,
+          "v": 7148614.0,
+          "ema": 707.6375204816705,
+          "sma": 717.647560941256,
+          "vwap": 715.0701614752356
+        },
+        {
+          "t": "2026-12-17T20:30:00+00:00",
+          "o": 718.5750122070312,
+          "h": 719.22998046875,
+          "l": 716.5,
+          "c": 719.0900268554688,
+          "v": 11955757.0,
+          "ema": 708.0866383786823,
+          "sma": 717.6653301532452,
+          "vwap": 715.1537419677475
         }
       ]
     },
     "^NDX": {
       "symbol": "^NDX",
-      "bar_time_utc": "2026-12-17T18:30:00+00:00",
-      "close": 27313.48046875,
-      "ema": 26462.3370805885,
-      "sma": 26557.976096754806,
-      "vwap": 27117.47279207555,
+      "bar_time_utc": "2026-12-17T20:30:00+00:00",
+      "close": 27411.1328125,
+      "ema": 26531.51224665418,
+      "sma": 26568.914272836537,
+      "vwap": 27181.733188586033,
       "pullback_signal": 0,
       "trend_carry_signal": 0,
       "pullback_pyramid_ok": false,
@@ -4461,39 +4461,17 @@
       "read": {
         "bias": "neutral",
         "strength": "weak",
-        "adx": 25.79,
-        "ema_slope_4bar": 139.9486,
+        "adx": 29.83,
+        "ema_slope_4bar": 140.6311,
         "regime_pct_24h": 100.0,
         "macro_tilt": "neutral",
         "flip": [
           "Close + ADX both push above EMA50 with ADX \u2265 20",
           "Or close below EMA50 with ADX rising past 20"
         ],
-        "narrative": "^NDX is neutral (ADX 25.8, close 27,313.48 vs EMA50 26,462.34) but the trend is only weak. The regime filter is mostly green."
+        "narrative": "^NDX is neutral (ADX 29.8, close 27,411.13 vs EMA50 26,531.51) but the trend is only weak. The regime filter is mostly green."
       },
       "bars": [
-        {
-          "t": "2026-09-28T13:30:00+00:00",
-          "o": 30428.076171875,
-          "h": 30472.76171875,
-          "l": 30235.57421875,
-          "c": 30268.271484375,
-          "v": 0.0,
-          "ema": 30213.330878473815,
-          "sma": 29629.476532451925,
-          "vwap": null
-        },
-        {
-          "t": "2026-09-28T14:30:00+00:00",
-          "o": 30270.875,
-          "h": 30281.5,
-          "l": 30082.97265625,
-          "c": 30211.2890625,
-          "v": 153625161.0,
-          "ema": 30213.250807259155,
-          "sma": 29635.81884014423,
-          "vwap": 30191.920572916668
-        },
         {
           "t": "2026-09-28T15:30:00+00:00",
           "o": 30215.939453125,
@@ -8865,22 +8843,44 @@
           "t": "2026-12-17T18:30:00+00:00",
           "o": 27328.482421875,
           "h": 27335.322265625,
-          "l": 27295.30859375,
-          "c": 27313.48046875,
-          "v": 65937871.0,
-          "ema": 26462.3370805885,
-          "sma": 26557.976096754806,
-          "vwap": 27117.47279207555
+          "l": 27247.904296875,
+          "c": 27251.794921875,
+          "v": 138464871.0,
+          "ema": 26459.918039534576,
+          "sma": 26557.501592548077,
+          "vwap": 27126.88441106595
+        },
+        {
+          "t": "2026-12-17T19:30:00+00:00",
+          "o": 27249.75390625,
+          "h": 27372.630859375,
+          "l": 27230.48046875,
+          "c": 27370.046875,
+          "v": 164489000.0,
+          "ema": 26495.60936641557,
+          "sma": 26562.207421875,
+          "vwap": 27155.14878192137
+        },
+        {
+          "t": "2026-12-17T20:30:00+00:00",
+          "o": 27369.66796875,
+          "h": 27411.275390625,
+          "l": 27274.080078125,
+          "c": 27411.1328125,
+          "v": 166279000.0,
+          "ema": 26531.51224665418,
+          "sma": 26568.914272836537,
+          "vwap": 27181.733188586033
         }
       ]
     },
     "GLD": {
       "symbol": "GLD",
-      "bar_time_utc": "2026-12-17T18:30:00+00:00",
-      "close": 339.3800048828125,
-      "ema": 338.22020500341773,
-      "sma": 336.38019690880407,
-      "vwap": 337.4900605695976,
+      "bar_time_utc": "2026-12-17T20:30:00+00:00",
+      "close": 339.1400146484375,
+      "ema": 338.31234898040407,
+      "sma": 336.4271946833684,
+      "vwap": 338.07461543534964,
       "pullback_signal": 0,
       "trend_carry_signal": 0,
       "pullback_pyramid_ok": false,
@@ -8890,39 +8890,17 @@
       "read": {
         "bias": "bullish",
         "strength": "chop",
-        "adx": 17.87,
-        "ema_slope_4bar": 0.0633,
+        "adx": 18.52,
+        "ema_slope_4bar": 0.2141,
         "regime_pct_24h": 100.0,
         "macro_tilt": "supports",
         "flip": [
-          "Close < EMA50 (338.22)",
-          "ADX falls below 20 (now 17.9)"
+          "Close < EMA50 (338.31)",
+          "ADX falls below 20 (now 18.5)"
         ],
-        "narrative": "GLD leans long (ADX 17.9, close 339.38 vs EMA50 338.22) and the tape is choppy. The regime filter is mostly green. Macro backdrop supports this read."
+        "narrative": "GLD leans long (ADX 18.5, close 339.14 vs EMA50 338.31) and the tape is choppy. The regime filter is mostly green. Macro backdrop supports this read."
       },
       "bars": [
-        {
-          "t": "2026-09-28T13:30:00+00:00",
-          "o": 379.760009765625,
-          "h": 381.5199890136719,
-          "l": 379.25,
-          "c": 379.7662048339844,
-          "v": 4790117.0,
-          "ema": 394.52517063969253,
-          "sma": 398.9270735520583,
-          "vwap": 380.17873128255206
-        },
-        {
-          "t": "2026-09-28T14:30:00+00:00",
-          "o": 379.7799987792969,
-          "h": 379.7900085449219,
-          "l": 376.8800048828125,
-          "c": 378.1914978027344,
-          "v": 2443396.0,
-          "ema": 393.8846344500079,
-          "sma": 398.71123891977163,
-          "vwap": 379.53978416662534
-        },
         {
           "t": "2026-09-28T15:30:00+00:00",
           "o": 378.1700134277344,
@@ -13295,11 +13273,33 @@
           "o": 339.6199951171875,
           "h": 339.989990234375,
           "l": 339.0400085449219,
-          "c": 339.3800048828125,
-          "v": 361116.0,
-          "ema": 338.22020500341773,
-          "sma": 336.38019690880407,
-          "vwap": 337.4900605695976
+          "c": 339.5397033691406,
+          "v": 937062.0,
+          "ema": 338.2264676891561,
+          "sma": 336.3814253586989,
+          "vwap": 337.6965616380402
+        },
+        {
+          "t": "2026-12-17T19:30:00+00:00",
+          "o": 339.55999755859375,
+          "h": 340.25,
+          "l": 339.30999755859375,
+          "c": 339.55499267578125,
+          "v": 870166.0,
+          "ema": 338.27856670823945,
+          "sma": 336.4026177039513,
+          "vwap": 337.96000647052256
+        },
+        {
+          "t": "2026-12-17T20:30:00+00:00",
+          "o": 339.5400085449219,
+          "h": 339.95001220703125,
+          "l": 339.0799865722656,
+          "c": 339.1400146484375,
+          "v": 578009.0,
+          "ema": 338.31234898040407,
+          "sma": 336.4271946833684,
+          "vwap": 338.07461543534964
         }
       ]
     }
@@ -13307,40 +13307,44 @@
   "errors": {},
   "macro": {
     "verdict": "RISK_OFF",
-    "risk_off_score": 3,
-    "risk_on_score": 0,
+    "risk_off_score": 5,
+    "risk_on_score": 1,
     "theme_hits": {
-      "war": 1,
+      "war": 2,
       "banking": 0,
       "recession": 0,
       "rate_hike": 1,
-      "crash": 1,
+      "crash": 2,
       "rate_cut": 0,
-      "risk_on": 0
+      "risk_on": 1
     },
     "sample_headlines": {
       "war": [
+        "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
         "China\u2019s military sought banned Nvidia chips for shadowy air base, records show - The Washington Post"
       ],
       "banking": [],
       "recession": [],
       "rate_hike": [
-        "European Central Bank follows Fed with rate hike after surprise UK hold"
+        "Fed's Bowman Warns AI Investment Risks Could Trigger Stock Market Correction, Says Fed Should Watch Impact Of 50 Basis Points Of Tightening - Yahoo Finance"
       ],
       "crash": [
-        "Pilots were warned of bad weather before fatal Florida jet crash"
+        "Pilots were warned of bad weather before fatal Florida jet crash",
+        "Cybersecurity experts say don't panic about recent AI announcements - Yahoo Finance"
       ],
       "rate_cut": [],
-      "risk_on": []
+      "risk_on": [
+        "How Friday\u2019s record $9 trillion \u2018triple witching\u2019 could clear a path for a monster year-end rally"
+      ]
     },
-    "n_headlines": 87,
+    "n_headlines": 86,
     "sources_used": [
       "bbc_world",
       "cnbc_top",
       "marketwatch",
       "newsapi"
     ],
-    "fetched_at": 1797533842.2188153,
+    "fetched_at": 1797547378.0614262,
     "risk_off_themes": [
       "banking",
       "crash",
