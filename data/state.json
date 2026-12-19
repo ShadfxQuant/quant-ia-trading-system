@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T12:59:01.674838+00:00",
+  "generated_at_utc": "2026-12-19T17:31:36.681867+00:00",
   "engine": {
     "pullback_base_pct": 0.3,
     "pullback_cap_pct": 1.0,
@@ -4464,13 +4464,13 @@
         "adx": 44.38,
         "ema_slope_4bar": 166.3209,
         "regime_pct_24h": 100.0,
-        "macro_tilt": "neutral",
+        "macro_tilt": "conflicts",
         "flip": [
           "Close < EMA50 (26,824.01)",
           "ADX falls below 20 (now 44.4)",
           "EMA50 crosses back below SMA130"
         ],
-        "narrative": "^NDX leans long (ADX 44.4, close 27,829.19 vs EMA50 26,824.01) and the trend is strong. The regime filter is mostly green."
+        "narrative": "^NDX leans long (ADX 44.4, close 27,829.19 vs EMA50 26,824.01) and the trend is strong. The regime filter is mostly green. Macro backdrop conflicts with this read \u2014 size cautiously."
       },
       "bars": [
         {
@@ -13307,42 +13307,42 @@
   },
   "errors": {},
   "macro": {
-    "verdict": "NEUTRAL",
-    "risk_off_score": 2,
-    "risk_on_score": 2,
+    "verdict": "RISK_OFF",
+    "risk_off_score": 3,
+    "risk_on_score": 1,
     "theme_hits": {
-      "war": 1,
+      "war": 0,
       "banking": 0,
-      "recession": 0,
+      "recession": 1,
       "rate_hike": 0,
-      "crash": 1,
+      "crash": 2,
       "rate_cut": 0,
-      "risk_on": 2
+      "risk_on": 1
     },
     "sample_headlines": {
-      "war": [
-        "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war - ABC News - Breaking News, Latest News and Videos"
-      ],
+      "war": [],
       "banking": [],
-      "recession": [],
+      "recession": [
+        "The U.S. economy may not be in a recession, but the housing market is - Axios"
+      ],
       "rate_hike": [],
       "crash": [
-        "Perella Weinberg\u2019s stock plunge exposes Wall Street\u2019s increasing run-on-the-rainmaker risk"
+        "Why this bond-market indicator suggests the stock market\u2019s selloff has further to go",
+        "Tesla Cybercab Crash Is a Trillion-Dollar Issue - Barron's"
       ],
       "rate_cut": [],
       "risk_on": [
-        "Stock Market News, Dec. 17, 2026: Nasdaq Jumps 4% on Tech Optimism - WSJ",
-        "How Friday\u2019s record $9 trillion \u2018triple witching\u2019 could clear a path for a monster year-end rally - MarketWatch"
+        "The stock market just staged a monster rally. Don't believe the hype - Yahoo Finance"
       ]
     },
-    "n_headlines": 82,
+    "n_headlines": 86,
     "sources_used": [
       "bbc_world",
       "cnbc_top",
       "marketwatch",
       "newsapi"
     ],
-    "fetched_at": 1797685142.558696,
+    "fetched_at": 1797701497.5984814,
     "risk_off_themes": [
       "banking",
       "crash",
