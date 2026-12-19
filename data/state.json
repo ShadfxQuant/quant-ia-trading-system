@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T20:29:18.846889+00:00",
+  "generated_at_utc": "2026-12-19T23:24:47.609463+00:00",
   "engine": {
     "pullback_base_pct": 0.3,
     "pullback_cap_pct": 1.0,
@@ -4464,13 +4464,13 @@
         "adx": 44.38,
         "ema_slope_4bar": 166.3209,
         "regime_pct_24h": 100.0,
-        "macro_tilt": "conflicts",
+        "macro_tilt": "neutral",
         "flip": [
           "Close < EMA50 (26,824.01)",
           "ADX falls below 20 (now 44.4)",
           "EMA50 crosses back below SMA130"
         ],
-        "narrative": "^NDX leans long (ADX 44.4, close 27,829.19 vs EMA50 26,824.01) and the trend is strong. The regime filter is mostly green. Macro backdrop conflicts with this read \u2014 size cautiously."
+        "narrative": "^NDX leans long (ADX 44.4, close 27,829.19 vs EMA50 26,824.01) and the trend is strong. The regime filter is mostly green."
       },
       "bars": [
         {
@@ -13307,44 +13307,43 @@
   },
   "errors": {},
   "macro": {
-    "verdict": "RISK_OFF",
-    "risk_off_score": 4,
-    "risk_on_score": 1,
+    "verdict": "NEUTRAL",
+    "risk_off_score": 3,
+    "risk_on_score": 2,
     "theme_hits": {
-      "war": 1,
+      "war": 0,
       "banking": 0,
       "recession": 1,
       "rate_hike": 0,
       "crash": 2,
       "rate_cut": 0,
-      "risk_on": 1
+      "risk_on": 2
     },
     "sample_headlines": {
-      "war": [
-        "Warren Buffett used a little-known trick before leaving $20M to each kid \u2014 use it now to prevent a family war - Yahoo Finance"
-      ],
+      "war": [],
       "banking": [],
       "recession": [
-        "The U.S. economy may not be in a recession, but the housing market is - Axios"
+        "Here are Skydance's plans for raises, bonuses, and layoffs in the new year - Business Insider"
       ],
       "rate_hike": [],
       "crash": [
         "From market rout to rally: How we navigated Wall Street's wild week in stocks",
-        "Tesla Cybercab Crash Is a Trillion-Dollar Issue - Barron's"
+        "Perella Weinberg shares plunge as rainmakers set to depart for rival - Financial Times"
       ],
       "rate_cut": [],
       "risk_on": [
-        "From market rout to rally: How we navigated Wall Street's wild week in stocks"
+        "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+        "US stocks rally a 3rd straight day as companies keep reporting fatter profits - AP News"
       ]
     },
-    "n_headlines": 86,
+    "n_headlines": 87,
     "sources_used": [
       "bbc_world",
       "cnbc_top",
       "marketwatch",
       "newsapi"
     ],
-    "fetched_at": 1797712159.8436408,
+    "fetched_at": 1797722688.8643074,
     "risk_off_themes": [
       "banking",
       "crash",
