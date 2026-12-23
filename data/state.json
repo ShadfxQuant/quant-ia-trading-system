@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-22T20:37:25.960329+00:00",
+  "generated_at_utc": "2026-12-23T00:45:30.222297+00:00",
   "engine": {
     "pullback_base_pct": 0.3,
     "pullback_cap_pct": 1.0,
@@ -19,10 +19,10 @@
     "SPY": {
       "symbol": "SPY",
       "bar_time_utc": "2026-12-22T20:30:00+00:00",
-      "close": 727.989990234375,
-      "ema": 719.3898405391066,
-      "sma": 720.0149653508113,
-      "vwap": 726.914708190056,
+      "close": 728.6799926757812,
+      "ema": 719.4168994583773,
+      "sma": 720.020273061899,
+      "vwap": 727.0034378319192,
       "pullback_signal": 0,
       "trend_carry_signal": 0,
       "pullback_pyramid_ok": false,
@@ -32,15 +32,15 @@
       "read": {
         "bias": "neutral",
         "strength": "strong",
-        "adx": 39.3,
-        "ema_slope_4bar": 1.4062,
+        "adx": 39.61,
+        "ema_slope_4bar": 1.4332,
         "regime_pct_24h": 100.0,
         "macro_tilt": "neutral",
         "flip": [
           "Close + ADX both push above EMA50 with ADX \u2265 20",
           "Or close below EMA50 with ADX rising past 20"
         ],
-        "narrative": "SPY is neutral (ADX 39.3, close 727.99 vs EMA50 719.39) and the trend is strong. The regime filter is mostly green."
+        "narrative": "SPY is neutral (ADX 39.6, close 728.68 vs EMA50 719.42) and the trend is strong. The regime filter is mostly green."
       },
       "bars": [
         {
@@ -4427,31 +4427,31 @@
           "h": 727.8099975585938,
           "l": 726.8300170898438,
           "c": 727.5839233398438,
-          "v": 28729852.0,
+          "v": 28770385.0,
           "ema": 719.0388140209323,
           "sma": 719.9228886530949,
-          "vwap": 726.9056342374582
+          "vwap": 726.9058383381827
         },
         {
           "t": "2026-12-22T20:30:00+00:00",
-          "o": 727.5800170898438,
-          "h": 727.989990234375,
+          "o": 727.5999755859375,
+          "h": 729.0599975585938,
           "l": 727.530029296875,
-          "c": 727.989990234375,
-          "v": 981462.0,
-          "ema": 719.3898405391066,
-          "sma": 720.0149653508113,
-          "vwap": 726.914708190056
+          "c": 728.6799926757812,
+          "v": 6857338.0,
+          "ema": 719.4168994583773,
+          "sma": 720.020273061899,
+          "vwap": 727.0034378319192
         }
       ]
     },
     "^NDX": {
       "symbol": "^NDX",
       "bar_time_utc": "2026-12-22T20:30:00+00:00",
-      "close": 27473.10546875,
-      "ema": 27153.60669533034,
-      "sma": 26810.34499699519,
-      "vwap": 27434.014835844526,
+      "close": 27520.66796875,
+      "ema": 27155.47189140877,
+      "sma": 26810.71086237981,
+      "vwap": 27443.341700494777,
       "pullback_signal": 0,
       "trend_carry_signal": 0,
       "pullback_pyramid_ok": true,
@@ -4461,16 +4461,16 @@
       "read": {
         "bias": "bullish",
         "strength": "strong",
-        "adx": 39.31,
-        "ema_slope_4bar": 52.4533,
+        "adx": 39.59,
+        "ema_slope_4bar": 54.3185,
         "regime_pct_24h": 100.0,
         "macro_tilt": "conflicts",
         "flip": [
-          "Close < EMA50 (27,153.61)",
-          "ADX falls below 20 (now 39.3)",
+          "Close < EMA50 (27,155.47)",
+          "ADX falls below 20 (now 39.6)",
           "EMA50 crosses back below SMA130"
         ],
-        "narrative": "^NDX leans long (ADX 39.3, close 27,473.11 vs EMA50 27,153.61) and the trend is strong. The regime filter is mostly green. Macro backdrop conflicts with this read \u2014 size cautiously."
+        "narrative": "^NDX leans long (ADX 39.6, close 27,520.67 vs EMA50 27,155.47) and the trend is strong. The regime filter is mostly green. Macro backdrop conflicts with this read \u2014 size cautiously."
       },
       "bars": [
         {
@@ -8865,23 +8865,23 @@
         {
           "t": "2026-12-22T20:30:00+00:00",
           "o": 27456.4609375,
-          "h": 27477.646484375,
+          "h": 27546.802734375,
           "l": 27456.4609375,
-          "c": 27473.10546875,
-          "v": 17706239.0,
-          "ema": 27153.60669533034,
-          "sma": 26810.34499699519,
-          "vwap": 27434.014835844526
+          "c": 27520.66796875,
+          "v": 131897728.0,
+          "ema": 27155.47189140877,
+          "sma": 26810.71086237981,
+          "vwap": 27443.341700494777
         }
       ]
     },
     "GLD": {
       "symbol": "GLD",
       "bar_time_utc": "2026-12-22T20:30:00+00:00",
-      "close": 329.29998779296875,
-      "ema": 334.24335646152906,
-      "sma": 336.91531160794773,
-      "vwap": 329.5097676940438,
+      "close": 329.7099914550781,
+      "ema": 334.25943503651376,
+      "sma": 336.91846548227164,
+      "vwap": 329.5063399160109,
       "pullback_signal": 0,
       "trend_carry_signal": 0,
       "pullback_pyramid_ok": false,
@@ -8891,16 +8891,16 @@
       "read": {
         "bias": "bearish",
         "strength": "strong",
-        "adx": 30.73,
-        "ema_slope_4bar": -0.9037,
+        "adx": 30.47,
+        "ema_slope_4bar": -0.8876,
         "regime_pct_24h": 100.0,
         "macro_tilt": "conflicts",
         "flip": [
-          "Close > EMA50 (334.24)",
-          "ADX falls below 20 (now 30.7)",
+          "Close > EMA50 (334.26)",
+          "ADX falls below 20 (now 30.5)",
           "EMA50 crosses back above SMA130"
         ],
-        "narrative": "GLD leans short (ADX 30.7, close 329.30 vs EMA50 334.24) and the trend is strong. The regime filter is mostly green. Macro backdrop conflicts with this read \u2014 size cautiously."
+        "narrative": "GLD leans short (ADX 30.5, close 329.71 vs EMA50 334.26) and the trend is strong. The regime filter is mostly green. Macro backdrop conflicts with this read \u2014 size cautiously."
       },
       "bars": [
         {
@@ -13287,21 +13287,21 @@
           "h": 329.4800109863281,
           "l": 328.67999267578125,
           "c": 329.0299987792969,
-          "v": 541086.0,
+          "v": 548053.0,
           "ema": 334.44512661126623,
           "sma": 336.8846963735727,
-          "vwap": 329.5125311630095
+          "vwap": 329.5119425144039
         },
         {
           "t": "2026-12-22T20:30:00+00:00",
-          "o": 329.05999755859375,
-          "h": 329.29998779296875,
+          "o": 329.04998779296875,
+          "h": 329.7250061035156,
           "l": 328.95001220703125,
-          "c": 329.29998779296875,
-          "v": 44948.0,
-          "ema": 334.24335646152906,
-          "sma": 336.91531160794773,
-          "vwap": 329.5097676940438
+          "c": 329.7099914550781,
+          "v": 666807.0,
+          "ema": 334.25943503651376,
+          "sma": 336.91846548227164,
+          "vwap": 329.5063399160109
         }
       ]
     }
@@ -13309,16 +13309,16 @@
   "errors": {},
   "macro": {
     "verdict": "RISK_OFF",
-    "risk_off_score": 4,
-    "risk_on_score": 0,
+    "risk_off_score": 5,
+    "risk_on_score": 1,
     "theme_hits": {
-      "war": 4,
+      "war": 5,
       "banking": 0,
       "recession": 0,
       "rate_hike": 0,
       "crash": 0,
       "rate_cut": 0,
-      "risk_on": 0
+      "risk_on": 1
     },
     "sample_headlines": {
       "war": [
@@ -13331,7 +13331,9 @@
       "rate_hike": [],
       "crash": [],
       "rate_cut": [],
-      "risk_on": []
+      "risk_on": [
+        "Week ahead: New inflation data, GDP reading and a possible Santa Claus rally - Fox Business"
+      ]
     },
     "n_headlines": 86,
     "sources_used": [
@@ -13340,7 +13342,7 @@
       "marketwatch",
       "newsapi"
     ],
-    "fetched_at": 1797971846.7801008,
+    "fetched_at": 1797986731.4904706,
     "risk_off_themes": [
       "banking",
       "crash",
