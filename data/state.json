@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T23:54:38.360116+00:00",
+  "generated_at_utc": "2026-12-26T13:59:43.629849+00:00",
   "engine": {
     "pullback_base_pct": 0.3,
     "pullback_cap_pct": 1.0,
@@ -35,13 +35,13 @@
         "adx": 45.79,
         "ema_slope_4bar": 2.4843,
         "regime_pct_24h": 100.0,
-        "macro_tilt": "conflicts",
+        "macro_tilt": "neutral",
         "flip": [
           "Close < EMA50 (724.45)",
           "ADX falls below 20 (now 45.8)",
           "EMA50 crosses back below SMA130"
         ],
-        "narrative": "SPY leans long (ADX 45.8, close 740.23 vs EMA50 724.45) and the trend is strong. The regime filter is mostly green. Macro backdrop conflicts with this read \u2014 size cautiously."
+        "narrative": "SPY leans long (ADX 45.8, close 740.23 vs EMA50 724.45) and the trend is strong. The regime filter is mostly green."
       },
       "bars": [
         {
@@ -4465,13 +4465,13 @@
         "adx": 42.44,
         "ema_slope_4bar": 111.1491,
         "regime_pct_24h": 100.0,
-        "macro_tilt": "conflicts",
+        "macro_tilt": "neutral",
         "flip": [
           "Close < EMA50 (27,384.37)",
           "ADX falls below 20 (now 42.4)",
           "EMA50 crosses back below SMA130"
         ],
-        "narrative": "^NDX leans long (ADX 42.4, close 28,059.87 vs EMA50 27,384.37) and the trend is strong. The regime filter is mostly green. Macro backdrop conflicts with this read \u2014 size cautiously."
+        "narrative": "^NDX leans long (ADX 42.4, close 28,059.87 vs EMA50 27,384.37) and the trend is strong. The regime filter is mostly green."
       },
       "bars": [
         {
@@ -8895,13 +8895,13 @@
         "adx": 25.5,
         "ema_slope_4bar": -0.1025,
         "regime_pct_24h": 100.0,
-        "macro_tilt": "conflicts",
+        "macro_tilt": "neutral",
         "flip": [
           "Close > EMA50 (333.14)",
           "ADX falls below 20 (now 25.5)",
           "EMA50 crosses back above SMA130"
         ],
-        "narrative": "GLD leans short (ADX 25.5, close 332.52 vs EMA50 333.14) but the trend is only weak. The regime filter is mostly green. Macro backdrop conflicts with this read \u2014 size cautiously."
+        "narrative": "GLD leans short (ADX 25.5, close 332.52 vs EMA50 333.14) but the trend is only weak. The regime filter is mostly green."
       },
       "bars": [
         {
@@ -13309,11 +13309,11 @@
   },
   "errors": {},
   "macro": {
-    "verdict": "RISK_OFF",
-    "risk_off_score": 4,
+    "verdict": "NEUTRAL",
+    "risk_off_score": 3,
     "risk_on_score": 2,
     "theme_hits": {
-      "war": 4,
+      "war": 3,
       "banking": 0,
       "recession": 0,
       "rate_hike": 0,
@@ -13323,9 +13323,9 @@
     },
     "sample_headlines": {
       "war": [
-        "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+        "Russia resumes strikes across Ukraine after ceasefire ends",
         "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-        "Why talk of US military action against Cuba is growing"
+        "Why are tensions high between the US and Cuba right now?"
       ],
       "banking": [],
       "recession": [],
@@ -13334,17 +13334,17 @@
       "rate_cut": [],
       "risk_on": [
         "Christmas Eve rally lifts our stocks \u2014 and why we\u2019re not sweating Meta\u2019s glasses setback",
-        "Stock market today: Dow, S&P 500 enjoy second straight weekly gain, Nasdaq rises as tech optimism fuels Santa Claus rally - Yahoo Finance"
+        "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily"
       ]
     },
-    "n_headlines": 85,
+    "n_headlines": 87,
     "sources_used": [
       "bbc_world",
       "cnbc_top",
       "marketwatch",
       "newsapi"
     ],
-    "fetched_at": 1798242879.1056159,
+    "fetched_at": 1798293584.1251957,
     "risk_off_themes": [
       "banking",
       "crash",
